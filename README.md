@@ -14,6 +14,19 @@ snacks are gone, in under 15 words.
 
 > Sorry, I stress-ate everything at 2 AM; my therapist calls it emotional defrosting.
 
+## Verify
+
+Run:
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
+
+Expected: exactly one line (no trailing newline in the file) — the excuse
+quoted above — at 13 words (under the 15-word limit) and 83 characters,
+within the 1–100 character limit enforced by `main.py`.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
